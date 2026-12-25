@@ -1,7 +1,7 @@
 # MainCrafts AI/ML Internship – Task 3
 ## Model Validation, Overfitting Control & Hyperparameter Tuning
 
-This project focuses on evaluating machine learning models, identifying and controlling overfitting, applying cross-validation, and optimizing hyperparameters using the **California Housing Dataset**.
+This project focuses on evaluating machine learning models, identifying and controlling overfitting, applying cross-validation and optimizing hyperparameters using the **California Housing Dataset**.
 
 ## Project Overview
 
